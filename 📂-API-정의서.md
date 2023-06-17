@@ -70,6 +70,12 @@
 <li><a href="#_http_response_10">HTTP response</a></li>
 </ul>
 </li>
+<li><a href="#_토스_키인_결제_사용자_계정별_결제_이력_조회_api">토스 키인 결제 사용자 계정별 결제 이력 조회 api</a>
+<ul class="sectlevel3">
+<li><a href="#_http_request_8">HTTP request</a></li>
+<li><a href="#_http_response_11">HTTP response</a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -241,7 +247,7 @@ Content-Length: 86
 Host: localhost:8080
 
 {
-  "token" : "f095250e-14ee-4758-afa7-d7c64173fc62",
+  "token" : "7963a7f3-8a98-4171-8766-3c1ffdaac195",
   "email" : "hello2@gmail.com"
 }</code></pre>
 </div>
@@ -357,8 +363,8 @@ Content-Length: 572
 {
   "isSuccess" : true,
   "body" : {
-    "accessToken" : "eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoiaGVsbG8zQGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwiaWF0IjoxNjg1Mjg5MzAzLCJleHAiOjE2ODUyOTExMDN9.Q84NB4p3Bclw5bWz05mc9AuyxqBjkV871QecMxEx6_E",
-    "refreshToken" : "eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9SRUZSRVNIX1RPS0VOIl0sImVtYWlsIjoiaGVsbG8zQGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwianRpIjoiOTY0ZDNkNjEtODY5NC00YjkwLTgxNjItZmQ3ZTJkNzczMTI3IiwiaWF0IjoxNjg1Mjg5MzAzLCJleHAiOjE2ODU4OTQxMDN9.d79p0U4ink9sLoE2Z8iH1vSXDI7kHz2wKS3ImdLUuQA"
+    "accessToken" : "eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoiaGVsbG8zQGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwiaWF0IjoxNjg3MDA4NjkwLCJleHAiOjE2ODcwMTA0OTB9.bfMsfv4nG4QUlkXQWnW-JftldQ-n7ev8QbLIVC3N7ck",
+    "refreshToken" : "eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9SRUZSRVNIX1RPS0VOIl0sImVtYWlsIjoiaGVsbG8zQGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwianRpIjoiMzkyM2RjMTEtNmI3OC00MDU1LTk4YjQtMjA3OGRhMTMxYzVkIiwiaWF0IjoxNjg3MDA4NjkwLCJleHAiOjE2ODc2MTM0OTB9.2iU4Fc08CmVGeJHdv9yWXSKXVMBN_7khnhVJP-yEvSU"
   }
 }</code></pre>
 </div>
@@ -447,7 +453,7 @@ Content-Length: 141
 <pre class="highlight nowrap"><code class="language-http" data-lang="http">POST /api/v1/auth/reIssuance HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9SRUZSRVNIX1RPS0VOIl0sImVtYWlsIjoiaGVsbG80QGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwianRpIjoiMjk5MWMxZDEtMTZjMi00MjdjLWI3MDItNTc2NmEzOThjMjQ1IiwiaWF0IjoxNjg1Mjg5MzAzLCJleHAiOjE2ODU4OTQxMDN9.Y-m7OLcUuY6XUlu_5QSShu5JbOSLV3p1VtIwUF5nc5k
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9SRUZSRVNIX1RPS0VOIl0sImVtYWlsIjoiaGVsbG80QGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwianRpIjoiZDgxZjA2MzAtZWU0NS00NmM5LTkwNTctZjhmNDU4ODc5ZGJkIiwiaWF0IjoxNjg3MDA4NjkwLCJleHAiOjE2ODc2MTM0OTB9.QR6BR9Uw7Qe9ljiusmT4mYE4j2oAFzapfcAfyLjtIoo
 Host: localhost:8080</code></pre>
 </div>
 </div>
@@ -490,8 +496,8 @@ Content-Length: 572
 {
   "isSuccess" : true,
   "body" : {
-    "accessToken" : "eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoiaGVsbG80QGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwiaWF0IjoxNjg1Mjg5MzAzLCJleHAiOjE2ODUyOTExMDN9.3UaoUtFFnzpixUZT_Kh5R9z3DxCO9I2Cq_ewdwBc5Uk",
-    "refreshToken" : "eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9SRUZSRVNIX1RPS0VOIl0sImVtYWlsIjoiaGVsbG80QGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwianRpIjoiYzZmZjJiOWYtNTQxMy00YTZkLTk3YWUtZGI3MmYxNGNkODk3IiwiaWF0IjoxNjg1Mjg5MzAzLCJleHAiOjE2ODU4OTQxMDN9.uS7j0wGOMtWFdJeFpfJ_nmVV-t6eHMRnlCxm-MYkh6c"
+    "accessToken" : "eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoiaGVsbG80QGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwiaWF0IjoxNjg3MDA4NjkwLCJleHAiOjE2ODcwMTA0OTB9.2QxjbHW21F7wuywonAOEf_BVi2uktLFSBLA_Z5NmMwc",
+    "refreshToken" : "eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9SRUZSRVNIX1RPS0VOIl0sImVtYWlsIjoiaGVsbG80QGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwianRpIjoiOTYzZGFlNTItZWI5Mi00NzAwLWJhZWItYjMwNmFjZTNiZmQ2IiwiaWF0IjoxNjg3MDA4NjkwLCJleHAiOjE2ODc2MTM0OTB9.Za58wExrX_ZIeyqR2LiFKxd4PhifcoSpS7NMVxalGm0"
   }
 }</code></pre>
 </div>
@@ -505,7 +511,7 @@ Content-Length: 572
 <pre class="highlight nowrap"><code class="language-http" data-lang="http">POST /api/v1/auth/reIssuance HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9SRUZSRVNIX1RPS0VOIl0sImVtYWlsIjoibm91c2VyMTIzQGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwianRpIjoiMzIxNTM2NmYtNDRlYy00ZjhiLTlhNzgtYWU4Y2Y1M2NkZWI4IiwiaWF0IjoxNjg1Mjg5MzAzLCJleHAiOjE2ODU4OTQxMDN9.VF7umAeUscz-DputLK0dpu9vkleaMQDQCPW8CZlaSvg
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9SRUZSRVNIX1RPS0VOIl0sImVtYWlsIjoibm91c2VyMTIzQGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwianRpIjoiM2Y1M2JjZTctMGVkOC00MGM2LWIxZmItMDJiNDBlZmNkYTRhIiwiaWF0IjoxNjg3MDA4NjkwLCJleHAiOjE2ODc2MTM0OTB9.EuSYEk2JrnKEf8gKK0wn2x1MkqL_tIDtvrFgNst1iOY
 Host: localhost:8080</code></pre>
 </div>
 </div>
@@ -626,7 +632,7 @@ Content-Length: 125
 <pre class="highlight nowrap"><code class="language-http" data-lang="http">POST /api/v1/toss-payments/key-in HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoia2V5SW5UZXN0QGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwiaWF0IjoxNjg1Mjg5MzAzLCJleHAiOjE2ODUyOTExMDN9.WUCM16VRv-iK7of8PNRY9UoiAMraxEOryXucDYBGUfg
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoia2V5SW5UZXN0QGdtYWlsLmNvbSIsImlzcyI6InBheW1lbnRzbGFiIiwiaWF0IjoxNjg3MDA4NjkxLCJleHAiOjE2ODcwMTA0OTF9.iDC_olaCYQrPEm9GcMw7uALIxHXtJTHeSqZjmIt9P5U
 Content-Length: 229
 Host: localhost:8080
 
@@ -720,7 +726,7 @@ X-Frame-Options: DENY</code></pre>
 <pre class="highlight nowrap"><code class="language-http" data-lang="http">POST /api/v1/toss-payments/key-in HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoia2V5SW5DYXJkTnVtVGVzdEBnbWFpbC5jb20iLCJpc3MiOiJwYXltZW50c2xhYiIsImlhdCI6MTY4NTI4OTMwMywiZXhwIjoxNjg1MjkxMTAzfQ.bhYkVNrKfOp6sqXwLD-g156_MEMhD1Ql5f9KBeIrrDw
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoia2V5SW5DYXJkTnVtVGVzdEBnbWFpbC5jb20iLCJpc3MiOiJwYXltZW50c2xhYiIsImlhdCI6MTY4NzAwODY5MSwiZXhwIjoxNjg3MDEwNDkxfQ.xb3ZVV7Ci9vsGXZpRHyxy1oJQwshhJPR9Kcd8ujyqIM
 Content-Length: 227
 Host: localhost:8080
 
@@ -815,6 +821,51 @@ Content-Length: 140
 </div>
 </div>
 </div>
+<div class="sect2">
+<h3 id="_토스_키인_결제_사용자_계정별_결제_이력_조회_api"><a class="link" href="#_토스_키인_결제_사용자_계정별_결제_이력_조회_api">토스 키인 결제 사용자 계정별 결제 이력 조회 api</a></h3>
+<div class="sect3">
+<h4 id="_http_request_8"><a class="link" href="#_http_request_8">HTTP request</a></h4>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight nowrap"><code class="language-http" data-lang="http">GET /api/v1/toss-payments?pageNum=0&amp;pageSize=6 HTTP/1.1
+Content-Type: application/json;charset=UTF-8
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzY29wZXMiOlsiUk9MRV9VU0VSIl0sImVtYWlsIjoicmVhZEhpc3Rvcmllc1Rlc3RAZ21haWwuY29tIiwiaXNzIjoicGF5bWVudHNsYWIiLCJpYXQiOjE2ODcwMDg2OTEsImV4cCI6MTY4NzAxMDQ5MX0.rSsiBttNmrGnkSJqnvJwHA05y3st7a5HKR0EreKCZug
+Host: localhost:8080</code></pre>
+</div>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_http_response_11"><a class="link" href="#_http_response_11">HTTP response</a></h4>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight nowrap"><code class="language-http" data-lang="http">HTTP/1.1 200 OK
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Length: 224
+
+{
+  "isSuccess" : true,
+  "body" : [ {
+    "orderId" : "ord_202306172137299642490491",
+    "orderName" : "테스트결제",
+    "amount" : 10000,
+    "status" : "DONE",
+    "approvedAt" : "2023-06-17T22:31:31.073328"
+  } ]
+}</code></pre>
+</div>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -824,5 +875,4 @@ Version 0.0.1<br>
 Last updated 2023-05-17 13:41:26 +0900
 </div>
 </div>
-
 </body>
